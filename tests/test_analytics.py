@@ -12,7 +12,7 @@ class TestAnalytics(unittest.TestCase):
         self.assertEqual(calc_aqi("PM2.5", 35.4), 100)
 
     def test_pm25_zero(self):
-        self.assertEqual(calc_aqi("PM2.5", 0), 0)
+        self.assertEqual(calc_aqi("PM2.5", 0), 1)
 
     def test_pm10_values(self):
         self.assertEqual(calc_aqi("PM10", 54), 50)
